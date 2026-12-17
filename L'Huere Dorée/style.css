@@ -1,0 +1,283 @@
+
+/* GENERAL PAGE STYLING */
+body {
+    background-color: #0b0b0b;
+    color: #eeeeee;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+.navbar {
+    background-color: #080808;
+    padding: 22px 0;
+    border-bottom: 1px solid #c9a45c;
+}
+
+.navbar-brand {
+    color: #d6ad60 !important;
+    font-family: "Bodoni MT", Didot, Georgia, serif;
+    font-size: 22px;
+    letter-spacing: 4px;
+}
+
+.navbar-nav .nav-link {
+    color: #d6ad60 !important;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 13px;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: white !important;
+}
+
+/* HOMEPAGE HERO */
+.hero {
+    background:
+        linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.8)),
+        url("images/film-background.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-bottom: 2px solid #c9a45c;
+}
+
+.hero h1 {
+    color: #d6ad60;
+    font-family: "Bodoni MT", Didot, Georgia, serif;
+    font-size: 60px;
+    letter-spacing: 9px;
+    margin: 0;
+}
+
+/* GENERAL HEADER - FILM ROOM AND OTHER PAGES */
+header:not(.hero) {
+    background: linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.9)), #080808;
+    text-align: center;
+    padding: 75px 20px;
+    border-bottom: 2px solid #c9a45c;
+}
+
+header:not(.hero) h1 {
+    color: #d6ad60;
+    font-family: Georgia, serif;
+    font-size: 48px;
+    letter-spacing: 6px;
+    margin-bottom: 10px;
+}
+
+header:not(.hero) p {
+    color: #cccccc;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* INTRODUCTION */
+.intro {
+    max-width: 950px;
+    margin: 55px auto;
+    padding: 35px;
+    text-align: center;
+}
+
+.intro h2 {
+    color: #d6ad60;
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+
+.eyebrow {
+    color: #d6ad60;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* CONTENT SECTIONS */
+.content {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 35px;
+    background-color: #1c1c1c;
+    border: 1px solid #333333;
+    border-left: 3px solid #c9a45c;
+    border-radius: 5px;
+}
+
+.content h2 {
+    color: #d6ad60;
+    font-family: Georgia, serif;
+    font-size: 29px;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #444444;
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+}
+
+.content h3 {
+    color: #e4c47d;
+    font-family: Georgia, serif;
+}
+
+.content p,
+.content li {
+    color: #cccccc;
+}
+
+/* IMAGES */
+.content img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #c9a45c;
+    border-radius: 4px;
+}
+
+/* POSTER GALLERY */
+.poster-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.poster {
+    text-align: center;
+}
+
+.poster img {
+    width: 100%;
+    max-width: 220px;
+    height: 320px;
+    object-fit: cover;
+    border: 1px solid #c9a45c;
+    border-radius: 4px;
+    transition: transform 0.3s;
+}
+
+.poster img:hover {
+    transform: scale(1.04);
+}
+
+.poster h3 {
+    color: #d6ad60;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    margin-top: 12px;
+}
+
+/* VIDEO AND TABLEAU */
+iframe {
+    max-width: 100%;
+    border: 1px solid #c9a45c;
+    border-radius: 4px;
+}
+
+.tableauPlaceholder {
+    max-width: 100%;
+    overflow: hidden;
+}
+
+/* FOOTER */
+footer {
+    background-color: #080808;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 30px;
+    margin-top: 60px;
+    border-top: 1px solid #c9a45c;
+}
+
+footer a {
+    color: #d6ad60;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* RESUME STYLING */
+.resume-container {
+    max-width: 850px;
+    background-color: #1c1c1c;
+    padding: 45px;
+    border: 1px solid #c9a45c;
+    border-radius: 5px;
+    margin: 40px auto;
+}
+
+.resume-name {
+    color: #d6ad60;
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+
+.resume-contact {
+    color: #cccccc;
+}
+
+.resume-section {
+    border-top: 1px solid #555555;
+    padding: 25px 0;
+}
+
+.resume-section h2 {
+    color: #d6ad60;
+    font-size: 23px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.resume-section h3 {
+    color: white;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.resume-section p,
+.resume-section li {
+    line-height: 1.7;
+    color: #dddddd;
+}
+
+/* MOBILE LAYOUT */
+@media (max-width: 700px) {
+    .hero h1 {
+        font-size: 34px;
+        letter-spacing: 4px;
+    }
+
+    header:not(.hero) h1 {
+        font-size: 32px;
+    }
+
+    .content,
+    .intro {
+        margin: 20px 12px;
+        padding: 22px;
+    }
+
+    .poster-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .poster img {
+        height: 250px;
+    }
+
+    .resume-container {
+        margin: 20px 12px;
+        padding: 22px;
+    }
+}
